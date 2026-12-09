@@ -1,0 +1,58 @@
+{
+  "ai_records": 188640,
+  "audit_flags": {
+    "encoding_artifact": 3,
+    "markdown": 27169,
+    "non_latin_script": 1817,
+    "reasoning_preamble": 9,
+    "repetition_loop": 803,
+    "task_refusal": 1043,
+    "think_tag": 1,
+    "unfilled_placeholder": 3509
+  },
+  "checks": [
+    "12 source families",
+    "132 balanced family/origin cells",
+    "unique record IDs",
+    "one human plus 10 distinct generators per pair",
+    "source group consistency",
+    "text SHA-256",
+    "prompt SHA-256",
+    "word counts",
+    "human null fields",
+    "uniform Parquet schema across all files",
+    "audit flags present"
+  ],
+  "generators": [
+    "Qwen3.8-27B-Q8_0",
+    "claude-haiku-5-5",
+    "claude-sonnet-5-5",
+    "deepseek-r1:14b",
+    "gemini-3.7-flash",
+    "gemma4:12b",
+    "gpt-5.6-luna",
+    "llama3.1:8b",
+    "ministral-3:14b",
+    "qwen3:14b"
+  ],
+  "human_records": 18864,
+  "schema_version": "3.0",
+  "source_families": [
+    "BBC",
+    "CMUBookSummary",
+    "CMV",
+    "CNN_Dailymail",
+    "GPABenchmark_written",
+    "IMDb",
+    "KaggleCompetition",
+    "NarrativeQA",
+    "Newsroom",
+    "PoemsDataset",
+    "SQuAD",
+    "Yelp"
+  ],
+  "source_groups": 18864,
+  "source_pairs": 18864,
+  "status": "passed",
+  "total_records": 207504
+}

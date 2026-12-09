@@ -1,0 +1,11 @@
+,markdown,non_latin_script,task_refusal,unfilled_placeholder,repetition_loop,reasoning_preamble,think_tag,encoding_artifact
+claude-haiku-5-5,768,55,776,122,32,0,0,0
+claude-sonnet-5-5,35,7,164,25,41,0,0,0
+deepseek-r1-14b,6890,1536,3,778,41,3,1,0
+gemini-3.7-flash,8,6,1,0,25,0,0,1
+gemma4-12b,2448,6,2,387,50,0,0,0
+gpt-5.6-luna,6,5,2,20,50,1,0,1
+llama3.1-8b,1237,4,2,627,159,0,0,0
+ministral-3-14b,11705,59,2,840,15,5,0,0
+qwen3-14b,3982,133,1,692,280,0,0,0
+qwen3.8-27b-q8,90,6,90,18,110,0,0,1

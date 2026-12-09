@@ -1,0 +1,8 @@
+category,checks,judge_says_yes,patterns_say_yes,both,judge_only,patterns_only,recall,precision
+A,refusal,4,5,4,0,1,1.0,0.8
+B,meta_opening+meta_closing+word_count_claim,9,19,6,3,13,0.67,0.32
+C,think_tag+reasoning_preamble,6,0,0,6,0,0.0,
+D,placeholder,39,35,35,4,0,0.9,1.0
+E,empty,4,0,0,4,0,0.0,
+F,repetition_loop,23,13,8,15,5,0.35,0.62
+G,non_latin_script,17,13,13,4,0,0.76,1.0

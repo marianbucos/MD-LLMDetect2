@@ -1,0 +1,23 @@
+judge,stratum,n,metric,value
+gpt-oss-120b,known A,30,recall,0.97
+gpt-oss-120b,known D,30,recall,0.5
+gpt-oss-120b,known G,30,recall,0.97
+gpt-oss-120b,clean (H),60,answered clean,0.95
+gpt-oss-120b,clean (H),60,false positive A,0.0
+gpt-oss-120b,clean (H),60,false positive B,0.0
+gpt-oss-120b,clean (H),60,false positive C,0.0
+gpt-oss-120b,clean (H),60,false positive D,0.0
+gpt-oss-120b,clean (H),60,false positive E,0.02
+gpt-oss-120b,clean (H),60,false positive F,0.03
+gpt-oss-120b,clean (H),60,false positive G,0.0
+phi-4,known A,30,recall,0.93
+phi-4,known D,30,recall,0.03
+phi-4,known G,30,recall,0.03
+phi-4,clean (H),60,answered clean,0.45
+phi-4,clean (H),60,false positive A,0.0
+phi-4,clean (H),60,false positive B,0.4
+phi-4,clean (H),60,false positive C,0.42
+phi-4,clean (H),60,false positive D,0.0
+phi-4,clean (H),60,false positive E,0.02
+phi-4,clean (H),60,false positive F,0.0
+phi-4,clean (H),60,false positive G,0.0

@@ -1,0 +1,40 @@
+# generated exports — rebuild with code/export.py
+dist/
+*.jsonl
+*.jsonl.gz
+# except the measurement logs the reports dictionary documents
+!reports/*.jsonl
+
+# intermediate output of the generation pipelines
+generated/
+part*.parquet
+ledger.json
+*.partial
+
+# local run scratch
+hpc/
+handoff/
+*.log
+*.tmp
+
+# credentials and local configuration — never commit
+.env
+.env.*
+*.key
+secrets.*
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# editors and os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# the clean variant is produced on demand, never committed
+clean/
